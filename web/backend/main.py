@@ -38,7 +38,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
 from app.graph import build_graph                  # noqa: E402
-from app.llm import get_llm, llm_available         # noqa: E402
+from app.llm import get_llm, llm_available, llm_model_name, llm_provider  # noqa: E402
 from app.portfolio_analysis import analyze_portfolio  # noqa: E402
 from app.tools import get_tavily_tool, read_portfolio_file  # noqa: E402
 from main import load_env_file                     # noqa: E402
@@ -125,6 +125,8 @@ def health() -> dict:
     return {
         "status": "ok",
         "llm_enabled": llm_available(),
+        "llm_provider": llm_provider(),
+        "llm_model": llm_model_name(),
         "tavily_live": _tavily_tool is not None,
         "agents": [
             "team_supervisor",
