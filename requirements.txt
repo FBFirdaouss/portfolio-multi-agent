@@ -10,3 +10,8 @@ langchain-openai>=0.3
 langchain-tavily>=0.2
 # Optional: convenient .env loading (main.py also has a tiny built-in loader)
 python-dotenv>=1.0
+# Web application only (FastAPI backend serving the React dashboard in web/)
+# The CLI, Tkinter GUI and tests do not need these.
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart>=0.0.9
