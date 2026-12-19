@@ -312,10 +312,9 @@ The portfolio is a JSON **list of holdings** with the brief's structure:
 
 Rules: `total_invested` should equal `quantity × purchase_price`;
 quantities/prices must be positive numbers; `purchase_date` is ISO
-`YYYY-MM-DD`; `sector` is free text. A ready-to-edit model is provided in
-[`my_portfolio_template.json`](my_portfolio_template.json); the bundled
-[`portfolio.json`](portfolio.json) is the worked sample (its first holding is
-the brief's AAPL example) used in the sample results below.
+`YYYY-MM-DD`; `sector` is free text. Copy the bundled
+[`portfolio.json`](portfolio.json) as a starting point for your own portfolio
+(its first holding is the brief's AAPL example; see the sample results below).
 
 ## 11. Generated report outline
 
@@ -525,7 +524,7 @@ python gui.py
 ## 17. Sample results
 
 On the bundled [`portfolio.json`](portfolio.json) (8 holdings, 5 sectors), the
-full pipeline produces (see [`reports/sample_report.md`](reports/sample_report.md)):
+full pipeline produces:
 
 | Metric | Value |
 |---|---|
@@ -544,8 +543,7 @@ additional return.
 
 ```text
 main.py                    CLI entry point (.env loading, graph invocation)
-portfolio.json             sample portfolio (brief structure)
-my_portfolio_template.json editable template for your own portfolio
+portfolio.json             sample portfolio (brief structure; copy for your own data)
 gui.py                     Tkinter desktop GUI (standard library only)
 requirements.txt           Python dependencies
 .env.example               API-key template (copy to .env — never commit .env)
@@ -565,7 +563,6 @@ web/
     src/App.jsx            5 pages: Dashboard, My Portfolio, AI Analysis, Market Insights, Reports
     src/components/        SVG charts (Charts.jsx), safe Markdown renderer
 
-reports/sample_report.md   report generated on the sample portfolio
 tests/                     19 offline tests (core, GUI, web API, LLM providers)
 TEST_CASES.md              manual test cases mapped to the brief requirements
 ```

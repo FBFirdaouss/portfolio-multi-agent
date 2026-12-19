@@ -48,7 +48,7 @@ Prerequisites: project installed (`pip install -r requirements.txt`,
 
 | ID | Requirement | Procedure | Expected result | Status |
 |---|---|---|---|---|
-| TC-12 | Exact outline, in order | Open `reports/report.md` (or `reports/sample_report.md`) and check headings | 1 Introduction on market landscape · 2 Portfolio Overview · 3 Investment Strategy · 4 Performance Analysis · 5 Recommendations · 6 Conclusion · 7 References — in this order, no missing/extra section | ✅ Verified |
+| TC-12 | Exact outline, in order | Open the generated `reports/report.md` and check headings | 1 Introduction on market landscape · 2 Portfolio Overview · 3 Investment Strategy · 4 Performance Analysis · 5 Recommendations · 6 Conclusion · 7 References — in this order, no missing/extra section | ✅ Verified |
 | TC-13 | Report content is correct and complete | Read the generated report | Holdings table (all 8, sorted by invested amount), sector allocation (Technology 74.6 %, Healthcare 7.4 %, Energy 6.4 %, Bonds 5.9 %, Finance 5.8 %), HHI = 0.57 "Highly concentrated", prioritised recommendations (reduce Technology > 50 %; review NVDA 35.2 % > 30 %; rebalance HHI ≥ 0.25); the no-current-prices limitation is stated, no fake return is shown | ✅ Verified |
 
 ## F. Deterministic calculations (auditable numbers)
