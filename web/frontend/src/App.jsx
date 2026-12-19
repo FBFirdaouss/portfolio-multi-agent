@@ -136,7 +136,9 @@ export default function App() {
 
   const stepsText = (result?.completed_steps || []).join(" ");
   const agentStatus = (id) => {
-    if (result && stepsText.includes(id)) return { label: "Completed", cls: "done" };
+    // The trace records supervisor decisions as "supervisor:<agent>".
+    const done = id === "team_supervisor" ? stepsText.includes("supervisor:") : stepsText.includes(id);
+    if (result && done) return { label: "Completed", cls: "done" };
     if (running) return { label: "Running…", cls: "running" };
     return { label: "Waiting", cls: "waiting" };
   };
