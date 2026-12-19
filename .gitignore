@@ -1,0 +1,10 @@
+# Secrets — never submit/commit API keys
+.env
+
+# Python artefacts
+__pycache__/
+*.pyc
+
+# Node / Vite artefacts (frontend; reinstall with `npm install`)
+web/frontend/node_modules/
+web/frontend/dist/

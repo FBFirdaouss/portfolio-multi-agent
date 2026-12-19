@@ -1,0 +1,12 @@
+# Core multi-agent framework (graph-based orchestration)
+langgraph>=0.2
+# LangChain core abstractions (tools, messages, runnables)
+langchain-core>=0.3
+# Optional: LLM provider used by the agents when OPENAI_API_KEY is set.
+# The project also runs fully offline (deterministic fallback) without it.
+langchain-openai>=0.3
+# Optional: pre-built Tavily web-search tool used by search_agent when
+# TAVILY_API_KEY is set. Without a key, an offline knowledge fallback is used.
+langchain-tavily>=0.2
+# Optional: convenient .env loading (main.py also has a tiny built-in loader)
+python-dotenv>=1.0
