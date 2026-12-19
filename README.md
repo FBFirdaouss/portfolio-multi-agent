@@ -12,7 +12,7 @@ structured analysis report with actionable recommendations.
 
 > **Instructor:** E. Nfaoui · **Module:** Multi-agent AI systems (LangGraph) ·
 > **Deliverables in this repo:** source code (CLI + desktop GUI + web app),
-> [`REPORT.md`](REPORT.md) (detailed project report), [`TEST_CASES.md`](TEST_CASES.md)
+> [`TEST_CASES.md`](TEST_CASES.md)
 > (manual verification cases mapped to the brief).
 
 ### Table of contents
@@ -567,7 +567,6 @@ web/
 
 reports/sample_report.md   report generated on the sample portfolio
 tests/                     19 offline tests (core, GUI, web API, LLM providers)
-REPORT.md                  detailed project report (design justifications)
 TEST_CASES.md              manual test cases mapped to the brief requirements
 ```
 
