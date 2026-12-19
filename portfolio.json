@@ -1,0 +1,66 @@
+[
+  {
+    "symbol": "AAPL",
+    "sector": "Technology",
+    "quantity": 13,
+    "purchase_price": 1202.57,
+    "total_invested": 15633.41,
+    "purchase_date": "2022-03-12"
+  },
+  {
+    "symbol": "MSFT",
+    "sector": "Technology",
+    "quantity": 20,
+    "purchase_price": 310.5,
+    "total_invested": 6210.0,
+    "purchase_date": "2021-06-18"
+  },
+  {
+    "symbol": "NVDA",
+    "sector": "Technology",
+    "quantity": 45,
+    "purchase_price": 480.2,
+    "total_invested": 21609.0,
+    "purchase_date": "2023-08-25"
+  },
+  {
+    "symbol": "AMZN",
+    "sector": "Technology",
+    "quantity": 18,
+    "purchase_price": 132.4,
+    "total_invested": 2383.2,
+    "purchase_date": "2022-01-27"
+  },
+  {
+    "symbol": "JNJ",
+    "sector": "Healthcare",
+    "quantity": 30,
+    "purchase_price": 150.75,
+    "total_invested": 4522.5,
+    "purchase_date": "2020-11-09"
+  },
+  {
+    "symbol": "JPM",
+    "sector": "Finance",
+    "quantity": 25,
+    "purchase_price": 142.3,
+    "total_invested": 3557.5,
+    "purchase_date": "2022-05-16"
+  },
+  {
+    "symbol": "XOM",
+    "sector": "Energy",
+    "quantity": 40,
+    "purchase_price": 98.6,
+    "total_invested": 3944.0,
+    "purchase_date": "2021-02-08"
+  },
+  {
+    "symbol": "BND",
+    "sector": "Bonds / Fixed Income",
+    "quantity": 50,
+    "purchase_price": 72.1,
+    "total_invested": 3605.0,
+    "purchase_date": "2023-03-03"
+  }
+]
